@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   test:
-    name: Test
+    name: Tests
     runs-on: ubuntu-latest
 
     steps:
